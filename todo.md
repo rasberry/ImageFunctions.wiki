@@ -3,6 +3,8 @@
 ## General ##
 * need to test -# option for all processors
 * refactor wiki generator to use msbuild task instead of tests
+  * BuildWikiTask fails for imagemagick
+  * ```dotnet msbuild /t:BuildWiki test\test.csproj /p:RebuildImages=true```
 * maybe color the 'usage' text a little ?
 * maybe add syntax to chain image functions together
   * possibly using '--' to separate actions
