@@ -5,7 +5,7 @@
 * refactor wiki generator to use msbuild task instead of tests
 * maybe color the 'usage' text a little ?
 * maybe add syntax to chain image functions together
-  * possibly using '--' to seperate actions
+  * possibly using '--' to separate actions
   * need to figure out input/output file(s)
   * is there a need for multiple-in / multiple-out ?
 * samplers seem to have a n off-by-one issue (see dotnet run -- areasmoother salieri-bx.png -t 2 --max-threads 1 --sampler 2)
@@ -24,7 +24,7 @@
       1. save border points for next area
       1. repeat
 * distance map
-  * maybe do a tree ring expanding from random cener points
+  * maybe do a tree ring expanding from random center points
     * for each pixel
     * find nearest starting point (trie?) - dotnet add package KdTree
     * calculate distance to point
@@ -35,7 +35,7 @@
       * ulam spiral primes
       * random
       * evenly spaced grid
-      * any number sequesnce from https://oeis.org/ - plot in a spiral ?
+      * any number sequence from https://oeis.org/ - plot in a spiral ?
     * allow csv, or external points list to be passed in
 * take a look at https://en.wikipedia.org/wiki/Rose_(mathematics)
   * https://en.wikipedia.org/wiki/Spirograph
@@ -49,7 +49,7 @@
   * add option to change starting point
 * Implement blind deconvolution
   * https://github.com/tianyishan/Blind_Deconvolution
-* Implment seam carving
+* Implement seam carving
   * add option to start at the global minima instead of just the top/left row
   * add option to find minima per row instead of just the next neighbor pixels
   * add option to save what was removed in another file. (image splitting ..!)
@@ -65,18 +65,18 @@
 * AS2 has an off-by-one error when using --rect option
 
 ## PixelateDetails ##
-* Paralellize and add progress bar
+* Parallelize and add progress bar
 * add a mode where borders inside of boxes are added
   * border color options [average, original, user specified color]
   * fill options [average, original, user specified color]
   * maybe include option to specify which boders to render ? (nesw) or (trbl)
 
 ## Derivatives ##
-* Paralellize and add progress bar
+* Parallelize and add progress bar
 * maybe add other types of derivatives
 
 ## ZoomBlur ##
-* add a vertial / horizontal only zoom blur (curtain blur ?)
+* add a vertical / horizontal only zoom blur (curtain blur ?)
 
 ## Swirl ##
 * is it possible to do a outer swirl (outside of radius towards edge instead of inwards?)
@@ -102,7 +102,7 @@
 * not really working well.. need a new visualization
 
 ## UlamSpiral ##
-* add support for color pallete
+* add support for color pallette
   * see https://github.com/rasberry/DensityBrot/blob/master/ColorMap.cs
   * option for starting at a different prime
   * option for coloring multiples
@@ -135,3 +135,10 @@
 * maybe research flood fill so i don't use random stack ?
 * see about replicating https://github.com/mxgmn/WaveFunctionCollapse
   * and https://www.gridbugs.org/wave-function-collapse/
+
+## Turmites ##
+* add colors (processor.cs line 97)
+  * should be able to use state\[x,y\] value % number of colors
+* implement rule.count
+* implement -img
+  * need to convert colors to a count
