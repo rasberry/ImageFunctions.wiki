@@ -216,7 +216,7 @@ Available Engines:
  -o# (w,h)                    Set the output image size (defaults to input image size)
 
 
-18. Turmites[options] [output image]
+18. Turmites [options] [output image]
  Turing machine mites/ants. see https://en.wikipedia.org/wiki/Turmite
  -p (string)                  LR pattern string. See below for full language (default 'LR')
  -e (edge rule)               Change edge handling rule (default Wrap)
