@@ -7,8 +7,9 @@ A collection of various image processing functions
 * test project
   * ```dotnet test```
 * build wiki
+  * TODO re-write this section
   * Only do this if all tests pass.
-  * Buiding the wiki may take a long time.
+  * Building the wiki may take a long time.
   * To regenerate test images include the parameter "--images"
   ```
   dotnet run -p test -- --images
