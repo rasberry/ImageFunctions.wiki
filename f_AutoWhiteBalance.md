@@ -10,5 +10,8 @@
 ```
 
 ## Examples ##
-|  |
-|--|
+|  | cloud | road |
+|--|-------|------|
+| Default | ![AutoWhiteBalance-cloud-1](img/AutoWhiteBalance-cloud-1.png "AutoWhiteBalance-cloud-1") | ![AutoWhiteBalance-road-1](img/AutoWhiteBalance-road-1.png "AutoWhiteBalance-road-1") |
+| -p 0.5% | ![AutoWhiteBalance-cloud-2](img/AutoWhiteBalance-cloud-2.png "AutoWhiteBalance-cloud-2") | ![AutoWhiteBalance-road-2](img/AutoWhiteBalance-road-2.png "AutoWhiteBalance-road-2") |
+| -b 8 | ![AutoWhiteBalance-cloud-3](img/AutoWhiteBalance-cloud-3.png "AutoWhiteBalance-cloud-3") | ![AutoWhiteBalance-road-3](img/AutoWhiteBalance-road-3.png "AutoWhiteBalance-road-3") |
