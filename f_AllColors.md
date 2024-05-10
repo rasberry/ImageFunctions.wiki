@@ -7,7 +7,7 @@
  -s (space)                   Sort by color space components (instead of pattern)
  -so (n,...)                  Change priority order of components (default 1,2,3,4)
  -ps                          Use multi-threaded sort function instead of regular sort
- -o (number)[%]               Color Offset to use (should be between 0% nad 100%
+ -o (number)[%]               Color Offset to use (should be between 0% and 100%
  -on (number)                 Absolute Color Offset to use (should be between -2147483648 and 2147483647
  -l / --legacy                Use original (legacy) algorithm
 
@@ -41,7 +41,7 @@
 |--|--------|
 | Default | ![AllColors-0](img/AllColors-0.png "AllColors-0") |
 | -l | ![AllColors-1](img/AllColors-1.png "AllColors-1") |
-| -s RGB -so 1,2,3 -on 427296640 | ![AllColors-2](img/AllColors-2.png "AllColors-2") |
+| -s RGB -so 1,2,3 -o 20% | ![AllColors-2](img/AllColors-2.png "AllColors-2") |
 | -s RGB -so 1,2,3 -l | ![AllColors-3](img/AllColors-3.png "AllColors-3") |
 | -s Cmyk -so 1,2,3 | ![AllColors-4](img/AllColors-4.png "AllColors-4") |
 | -s HSV -so 2,1,3 | ![AllColors-5](img/AllColors-5.png "AllColors-5") |
