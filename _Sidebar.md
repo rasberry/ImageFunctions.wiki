@@ -11,6 +11,7 @@
 	* [FloodFill](f_FloodFill)
 	* [GraphNet](f_GraphNet)
 	* [ImgDiff](f_ImgDiff)
+	* [Life](f_Life)
 	* [Maze](f_Maze)
 	* [PixelateDetails](f_PixelateDetails)
 	* [PixelRules](f_PixelRules)
