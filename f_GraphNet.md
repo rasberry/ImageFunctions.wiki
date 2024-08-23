@@ -6,7 +6,7 @@
  -b (number)                  Number of states (default 2)
  -n (number)                  Number of nodes in the network (defaults to width of image)
  -c (number)                  Connections per node (default 3)
- -p (number)                  Chance of inserting a perturbation (default 0)
+ -p (number[%])               Chance of inserting a perturbation (default 0)
  -rs (number)                 Random Int32 seed value (defaults to system picked)
 
 ```

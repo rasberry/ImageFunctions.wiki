@@ -4,7 +4,7 @@
 ```
  Encrypt or Decrypts the pixels of an image
  Note: (text) is escaped using RegEx syntax so that passing binary data is possible. Also see -raw option
- -d                           Enable decryption (default is to encrypt)
+ -d                           Enable decryption (default is to encrypt
  -p (text)                    Password used to encrypt / decrypt image
  -pi                          Ask for the password on the command prompt (instead of -p)
  -raw                         Treat password text as a raw string (shell escaping still applies)

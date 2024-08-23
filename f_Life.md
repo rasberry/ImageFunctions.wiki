@@ -6,9 +6,9 @@
  -i (number)                  maximum number of iterations (default 10000)
  -nl                          render the output on a new layer instead of replacing the original one
  -ch                          run one simulation per channel (RGB)
- -th (number%)                threshold for picking white/black (default 50%)
+ -th (number[%])              threshold for picking white/black (default 50%)
  -nh                          disable recording history trails
- -b (number%)                 brighten history pixels by amount
+ -b (number[%])               brighten history pixels by amount
  -s                           Stop when population stabilizes for 10 iterations
  -w                           Let world wrap around at the edges
 

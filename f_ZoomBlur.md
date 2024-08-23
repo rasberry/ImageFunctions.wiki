@@ -3,10 +3,10 @@
 ## Usage ##
 ```
  Blends rays of pixels to produce a 'zoom' effect
- -z  (number)[%]              Zoom amount (default 1.1)
+ -z (number[%])               Zoom amount (default 1.1)
  -cc (number) (number)        Coordinates of zoom center in pixels
- -cp (number)[%] (number)[%]  Coordinates of zoom center by proportion (default 50% 50%)
- --sampler (name)             Use given (registered) sampler (defaults to nearest pixel)
+ -cp (number[%]) (number[%])  Coordinates of zoom center by proportion (default 50% 50%)
+ --sampler (name)             Use given (registered) sampler (defaults to nearest neighbor)
  --metric (name)              Use a (registered) distance metric (defaults to euclidean)
 
 ```

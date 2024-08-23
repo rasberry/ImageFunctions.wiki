@@ -4,10 +4,10 @@
 ```
  Warps an image using a mapping function
  -cx (number) (number)        Coordinates of center in pixels
- -cp (number)[%] (number)[%]  Coordinates of center by proportion (default 50% 50%)
+ -cp (number[%]) (number[%])  Coordinates of center by proportion (default 50% 50%)
  -e (number)                  (e) Power Exponent (default 2.0)
- -m (mode)                    Choose mode (default Polynomial)
- --sampler (name)             Use given (registered) sampler (defaults to nearest pixel)
+ -m (Mode)                    Choose mode (default Polynomial)
+ --sampler (name)             Use given (registered) sampler (defaults to nearest neighbor)
 
  Available Modes
  1. Polynomial                x^e/w, y^e/h

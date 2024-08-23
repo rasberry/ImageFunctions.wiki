@@ -3,7 +3,7 @@
 ## Usage ##
 ```
  Creates a spear graphic
- -g (name)                    Choose which graphic to create
+ -g (Graphic)                 Choose which graphic to create
  -bg (color)                  Change Background color (default transparent)
  -rs (number)                 Random Int32 seed value (defaults to system picked)
 

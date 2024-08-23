@@ -4,8 +4,8 @@
 ```
  Creates areas of flat color by recursively splitting high detail chunks
  -p                           Use proportianally sized sections (default is square sized sections)
- -s (number)[%]               Multiple or percent of image dimension used for splitting (default 2.0)
- -r (number)[%]               Count or percent or sections to re-split (default 50%)
+ -s (number[%])               Multiple or percent of image dimension used for splitting (default 2.0)
+ -r (number[%])               Count or percent of sections to re-split (default 50%)
 
 ```
 

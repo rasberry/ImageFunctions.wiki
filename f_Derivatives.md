@@ -3,7 +3,7 @@
 ## Usage ##
 ```
  Computes the color change rate - similar to edge detection
- -g                           Grayscale output
+ -g                           Enable grayscale output
  -a                           Calculate absolute value difference
 
 ```

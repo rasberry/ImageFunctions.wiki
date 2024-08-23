@@ -8,8 +8,8 @@
  -i                           Replace pixels with ones taken the second layer
  -r (color)                   Treat all pixels of given color as starting points
  -s (number[%])               How similar pixels should be to match range: [0.0,1.0] (default 100%)
- -f (type)                    Use specified fill method (default BreadthFirst)
- -m (type)                    Use specified mapping method (default Coordinate)
+ -f (Fill)                    Use specified fill method (default BreadthFirst)
+ -m (Map)                     Use specified mapping method (default Coordinate)
  -nl                          Create a new layer instead of replacing original(s)
  --metric (name)              Use a (registered) distance metric (defaults to euclidean)
 
@@ -18,10 +18,10 @@
  1. DepthFirst
 
  Map Type:
- 0. Horizontal
- 1. Vertical
- 2. Random
- 3. Coordinate
+ 1. Horizontal
+ 2. Vertical
+ 3. Random
+ 4. Coordinate
 
 ```
 

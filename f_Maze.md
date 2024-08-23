@@ -3,7 +3,7 @@
 ## Usage ##
 ```
  Draws one of several mazes
- -m  (maze)                   Choose a maze (default prims)
+ -m (Maze)                    Choose a maze (default prims)
  -cc (color)                  Change cell color (default black)
  -wc (color)                  Change wall color (default white)
  -rs (number)                 Random Int32 seed value (defaults to system picked)

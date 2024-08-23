@@ -3,10 +3,10 @@
 ## Usage ##
 ```
  Average a set of pixels by following a minimaztion function
- -m (mode)                    Which mode to use (default StairCaseDescend)
+ -m (Mode)                    Which mode to use (default StairCaseDescend)
  -n (number)                  Number of times to apply operation (default 1)
  -x (number)                  Maximum number of iterations - in case of infinite loops (default 100)
- --sampler (name)             Use given (registered) sampler (defaults to nearest pixel)
+ --sampler (name)             Use given (registered) sampler (defaults to nearest neighbor)
  --metric (name)              Use a (registered) distance metric (defaults to euclidean)
 
  Available Modes

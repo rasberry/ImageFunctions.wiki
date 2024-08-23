@@ -4,12 +4,12 @@
 ```
  Highlights differences between two images.
  By default differences are highlighted based on distance ranging from highlight color to white
- -o (number)[%]               Overlay highlight color at given opacity
+ -o (number[%])               Overlay highlight color at given opacity
  -i                           Match identical pixels instead of differences
  -x                           Output original pixels instead of highlighting them
  -c (color)                   Change highlight color (default is magenta)
- -m (metric)                  Use another (registered) distance metric (default Euclidean)
  -nl                          Create a third layer instead of replacing two with one
+ --metric (name)              Use a (registered) distance metric (defaults to euclidean)
 
 ```
 

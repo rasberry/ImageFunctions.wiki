@@ -8,6 +8,7 @@
 	* [Deform](f_Deform)
 	* [Derivatives](f_Derivatives)
 	* [Encrypt](f_Encrypt)
+	* [FibSquares](f_FibSquares)
 	* [FloodFill](f_FloodFill)
 	* [GraphNet](f_GraphNet)
 	* [ImgDiff](f_ImgDiff)

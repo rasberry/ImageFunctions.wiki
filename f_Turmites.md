@@ -3,8 +3,8 @@
 ## Usage ##
 ```
  Turing machine mites/ants. see https://en.wikipedia.org/wiki/Turmite
- -p (string)                  LR pattern string. See below for full language (default 'LR')
- -e (edge rule)               Change edge handling rule (default Wrap)
+ -p (Pattern)                 LR pattern string. See below for full language (default 'LR')
+ -e (EdgeRule)                Change edge handling rule (default Wrap)
  -s (x,y)                     Starting location of turmite (defaults to center coordinate)
  -i (number)                  Number of iterations (default 1000)
 

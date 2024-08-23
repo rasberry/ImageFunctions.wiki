@@ -6,7 +6,7 @@
  -n (number)                  Max Number of start nodes (defaults to 1 or number of -pp/-xy options)
  -rs (seed)                   Options number seed for the random number generator
  -xy (number) (number)        Add a start node (in pixels) - multiple allowed
- -pp (number)[%] (number)[%]  Add a start node (by proportion) - multiple allowed
+ -pp (number[%]) (number[%])  Add a start node (by proportion) - multiple allowed
  -alt                         Use alternate rendering uses slightly less memory
 
 ```
