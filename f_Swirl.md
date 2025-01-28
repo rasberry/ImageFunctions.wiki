@@ -3,8 +3,8 @@
 ## Usage ##
 ```
  Smears pixels in a circle around a point
- -cx (number) (number)        Swirl center X and Y coordinate in pixels
- -cp (number[%]) (number[%])  Swirl center X and Y coordinate proportionally (default 50%,50%)
+ -cx (x,y)                    Swirl center X and Y coordinate in pixels
+ -cp (x,y)                    Swirl center X and Y coordinate proportionally (default 50%,50%)
  -rx (number)                 Swirl radius in pixels
  -rp (number[%])              Swirl radius proportional to smallest image dimension (default 90%)
  -s (number)                  Number of rotations (default 0.9)

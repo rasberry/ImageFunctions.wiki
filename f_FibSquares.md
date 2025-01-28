@@ -3,11 +3,11 @@
 ## Usage ##
 ```
  Divides the canvas into squares and remainders consecutively which creates a Fibonacci-like sequence
- -m (mode) (DrawModeKind)     Choose drawing mode (default Plain)
+ -m (DrawModeKind)            Choose drawing mode (default Plain)
  -s                           Use spiral sequence ordering instead or random
  -b                           Also draw borders around each square
- -rs (number) (number)        Set the random number seed to produce consistent imges
- -w (sweep) (SweepKind)       Tweak the processing to avoid getting stuck at a dead-end (default Resize)
+ -rs (number)                 Set the random number seed to produce consistent imges
+ -w (SweepKind)               Tweak the processing to avoid getting stuck at a dead-end (default Resize)
 
  Available Modes:
  0. Nothing                   Don't draw boxes - combine with '-b' to draw only borders

@@ -3,8 +3,8 @@
 ## Usage ##
 ```
  Warps an image using a mapping function
- -cx (number) (number)        Coordinates of center in pixels
- -cp (number[%]) (number[%])  Coordinates of center by proportion (default 50% 50%)
+ -cx (x,y)                    Coordinates of center in pixels
+ -cp (x,y)                    Coordinates of center by proportion (default 50% 50%)
  -e (number)                  (e) Power Exponent (default 2.0)
  -m (Mode)                    Choose mode (default Polynomial)
  --sampler (name)             Use given (registered) sampler (defaults to nearest neighbor)
