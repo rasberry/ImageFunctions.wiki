@@ -23,10 +23,10 @@
  10. Division                 Recursize division algorithm
 
  Available Sequence Options: (Only for Growing Tree)
- 1. (N)ewest                  Pick the most recent visited cell (recursive backtracker)
- 2. (O)ldest                  Pick the lest recent visited cell
- 3. (M)iddle                  Pick the middle cell of the current path
- 4. (R)Random                 Pick a random cell in the current path (Prim's)
+ 1. Newest                    (N)ewest
+ 2. Oldest                    (O)ldest
+ 3. Middle                    (M)iddle
+ 4. Random                    (R)Random
 
 ```
 
