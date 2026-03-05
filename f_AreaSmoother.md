@@ -4,8 +4,7 @@
 ```
  Blends adjacent areas of flat color together by sampling the nearest two colors to the area
  -t (number)                  Number of times to run fit function (default 7)
- -r                           Draw the gradient ratio as a grayscale image instead of modifying the o
-                              riginal colors
+ -r                           Draw the gradient ratio as a grayscale image instead of modifying the original colors
  --sampler (name)             Use given (registered) sampler (defaults to nearest neighbor)
  --metric (name)              Use a (registered) distance metric (defaults to euclidean)
 

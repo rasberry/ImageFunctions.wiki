@@ -1,5 +1,10 @@
 # Image Functions #
 A collection of various image processing functions
 
+* [Home](home)
+* [Usage](usage)
+* [Examples](examples)
+* [TODO](todo)
+
 ## Plugins ##
 TODO

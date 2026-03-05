@@ -7,8 +7,7 @@
  -s                           Use spiral sequence ordering instead or random
  -b                           Also draw borders around each square
  -rs (number)                 Set the random number seed to produce consistent imges
- -w (SweepKind)               Tweak the processing to avoid getting stuck at a dead-end (default Resi
-                              ze)
+ -w (SweepKind)               Tweak the processing to avoid getting stuck at a dead-end (default Resize)
 
  Available Modes:
  0. Nothing                   Don't draw boxes - combine with '-b' to draw only borders

@@ -4,22 +4,17 @@
 ```
  Creates an Ulam spiral graphic
  -p                           Color pixel if prime (true if -f not specified)
- -f                           Color pixel based on number of divisors; dot size is proportional to di
-                              visor count
+ -f                           Color pixel based on number of divisors; dot size is proportional to divisor count
  -6m                          Color primes depending on if they are 6*m+1 or 6*m-1
  -cc (x,y)                    Center x,y coordinate (default 0,0)
  -m (Mapping)                 Mapping used to translate x,y into an index number (default spiral)
  -s (number)                  Spacing between points (default 1)
  -ds (number)                 Maximum dot size in pixels; decimals allowed (default 1.0)
  -dt (Dot)                    Dot used for drawing (default circle)
- -c1 (color)                  Color to be used depending on mode. (setting any of the colors is optio
-                              nal)
- -c2 (color)                  Color to be used depending on mode. (setting any of the colors is optio
-                              nal)
- -c3 (color)                  Color to be used depending on mode. (setting any of the colors is optio
-                              nal)
- -c4 (color)                  Color to be used depending on mode. (setting any of the colors is optio
-                              nal)
+ -c1 (color)                  Color to be used depending on mode. (optional)
+ -c2 (color)                  Color to be used depending on mode. (optional)
+ -c3 (color)                  Color to be used depending on mode. (optional)
+ -c4 (color)                  Color to be used depending on mode. (optional)
 
  Color Mappings:
  default                      c1=background  c2=primes
