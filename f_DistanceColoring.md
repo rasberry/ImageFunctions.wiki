@@ -5,6 +5,7 @@
  Colors pixels with the smallest color index determined by distance to the nearest same color
  -p (PlacementKind)           Placement type (defaults to random)
  -rs (number)                 Random Int32 seed value (defaults to system picked)
+ --gradient (name)            Use a (registered) gradient
 
  Available Placements:
  0. None

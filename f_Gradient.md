@@ -7,8 +7,8 @@
  -d (DirectionKind)           Gradient Direction (default Forward)
  -ps (x,y)                    Staring point coordinates
  -pe (x,y)                    Ending point coordinates
- -pps (x,y)                   Staring point relative(%) coordinates
- -ppe (x,y)                   Ending point relative(%) coordinates
+ -pps (x,y)                   Staring point proportional(%) coordinates
+ -ppe (x,y)                   Ending point proportional(%) coordinates
  -s (number)                  Gradient speed multiplier (default 1.0)
  -o (number)                  Gradient color offset (default 0.0)
  -r                           Restrict gradient to area defined by the coordinates

@@ -5,6 +5,7 @@
 	* [AreaSmoother](f_AreaSmoother)
 	* [AreaSmoother2](f_AreaSmoother2)
 	* [AutoWhiteBalance](f_AutoWhiteBalance)
+	* [ComplexPlot](f_ComplexPlot)
 	* [Deform](f_Deform)
 	* [Derivatives](f_Derivatives)
 	* [DistanceColoring](f_DistanceColoring)
